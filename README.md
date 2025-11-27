@@ -126,4 +126,3 @@ php artisan serve
 ✔ .env is NOT included in the repo
 ✔ API keys removed
 ✔ vendor/ and node_modules/ ignored
-✔ gitignored correctly configured
