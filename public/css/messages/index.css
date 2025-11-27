@@ -1,0 +1,93 @@
+/* General Container */
+.messaging-container {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+/* Page Title */
+.messaging-container h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Search Bar */
+.messaging-container .search-bar input {
+    border: 1px solid #e0e0e0;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.messaging-container .search-bar input:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+}
+
+/* Conversation Link */
+.messaging-container .conversation-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.messaging-container .conversation-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.messaging-container .conversation-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Avatar Styling */
+.messaging-container .avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #dc3545;
+    object-fit: cover;
+}
+
+/* Conversation Content */
+.messaging-container .conversation-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.messaging-container .conversation-message {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.messaging-container .conversation-date {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Floating Button */
+.messaging-container .floating-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #dc3545;
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.messaging-container .floating-button:hover {
+    background-color: #c82333;
+    transform: scale(1.1);
+}

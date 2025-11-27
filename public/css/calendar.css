@@ -1,0 +1,74 @@
+/* Calendar Container */
+#calendar {
+    max-width: 100%;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Notification Container */
+#notification-container {
+    text-align: center;
+    margin-bottom: 10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Event Styling */
+.fc-event {
+    border-radius: 5px;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.fc-event.booked {
+    background-color: orange;
+    color: white;
+    cursor: not-allowed;
+}
+
+.fc-event.unavailable {
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+.fc-daygrid-day {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.fc-daygrid-day:hover {
+    background-color: #f0f8ff;
+}
+
+/* Notification Messages */
+.notification {
+    margin: 0 auto;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.notification.success {
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+.notification.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+

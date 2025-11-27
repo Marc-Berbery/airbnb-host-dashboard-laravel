@@ -1,0 +1,41 @@
+.links:hover {
+    color: #fff !important;
+    transition: color 0.3s ease;
+}
+
+footer,
+footer.a,
+footer.p {
+    margin-top: auto !important;
+    /* background-color: rgb(44, 62, 80);
+    opacity: .6; */
+    background: rgba(44, 62, 80, 0.8);
+    backdrop-filter: blur(20px);
+    color: #bdc3c7 !important;
+}
+
+.links {
+    color: #bdc3c7 !important;
+}
+
+h6,
+p,
+li {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+h6 {
+    color: #f4f4f4 !important;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container-footer {
+    max-width: 1320px;
+}
