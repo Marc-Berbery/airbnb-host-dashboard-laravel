@@ -120,9 +120,3 @@ php artisan migrate
 
 7. Run the Server
 php artisan serve
-
-🔒 Security Notes
-
-✔ .env is NOT included in the repo
-✔ API keys removed
-✔ vendor/ and node_modules/ ignored
